@@ -1,0 +1,5 @@
+algo,difficulty,total,top1,top5,miss
+blend,1,300,0.167,0.363,0.637
+blend,2,300,0.193,0.390,0.610
+blend,3,300,0.220,0.467,0.533
+blend,overall,900,0.193,0.407,0.593

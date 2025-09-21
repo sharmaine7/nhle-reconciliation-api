@@ -1,0 +1,8 @@
+flask
+numpy
+pandas
+rapidfuzz
+scikit-learn
+matplotlib
+requests
+pytest
